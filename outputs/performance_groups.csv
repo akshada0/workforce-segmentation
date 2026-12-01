@@ -1,0 +1,4 @@
+performance_group,employees,attrition_rate,avg_satisfaction
+Low (<3),351,0.274,2.807
+Core (3-3.9),678,0.109,3.522
+High (4+),471,0.18,3.421

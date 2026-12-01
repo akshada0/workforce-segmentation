@@ -1,0 +1,7 @@
+department,employees,attrition_rate,avg_performance,avg_satisfaction,dominant_segment,share_in_high_risk
+Sales,298,0.245,3.419,3.056,S0: Younger / Short tenure,0.48
+Customer Support,295,0.197,3.234,3.21,S0: Younger / Short tenure,0.386
+Operations,310,0.142,3.498,3.39,S0: Younger / Short tenure,0.248
+HR,82,0.159,3.483,3.357,S0: Younger / Short tenure,0.244
+Engineering,324,0.133,3.83,3.497,S0: Younger / Short tenure,0.207
+Finance,191,0.126,3.56,3.492,S2: Long tenure / Older,0.162

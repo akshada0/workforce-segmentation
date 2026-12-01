@@ -1,0 +1,3 @@
+risk_tier,employees,attrition_rate,avg_satisfaction,avg_overtime
+High,452.0,0.469,2.321,28.841
+Low,1048.0,0.041,3.755,11.251

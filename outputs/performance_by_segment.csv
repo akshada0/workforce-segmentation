@@ -1,0 +1,5 @@
+segment,Low (<3),Core (3-3.9),High (4+)
+S0: Younger / Short tenure,0.128,0.467,0.405
+S1: High absence / Low performance,0.93,0.07,0.0
+S2: Long tenure / Older,0.141,0.747,0.112
+S3: High overtime / Poor work-life balance,0.004,0.298,0.698

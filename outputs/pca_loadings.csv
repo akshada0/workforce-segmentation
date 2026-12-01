@@ -1,0 +1,13 @@
+,PC1,PC2,PC3
+age,0.166,0.501,-0.003
+tenure_years,0.202,0.482,0.008
+monthly_salary_k,0.256,0.359,0.333
+performance_rating,0.244,-0.112,0.524
+satisfaction_score,0.429,-0.125,-0.1
+engagement_score,0.398,-0.212,0.046
+training_hours,0.165,-0.378,0.311
+overtime_hours_month,-0.205,0.032,0.569
+absenteeism_days,-0.383,0.214,-0.081
+promotions_last_5y,0.331,0.245,0.0
+work_life_balance,0.347,-0.006,-0.373
+years_since_promotion,-0.139,0.258,0.188
